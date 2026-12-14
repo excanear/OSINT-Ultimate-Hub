@@ -422,6 +422,7 @@ sha256sum evidencia.* > hashes.sha256
 |---|---|---|---|---|
 | [Epieos](https://epieos.com/) | Pivot por email/telefone → contas (Google, etc.) | Web | 💲 | 🟩 |
 | [OSINT Industries](https://www.osint.industries/) | Lookup de email/telefone/username em centenas de módulos | Web/API | 💰 | 🟩 |
+| [UserSearch](https://usersearch.com/) | Pesquisa profissional de nomes de usuário, emails e telefones com dados públicos e premium integrados em uma plataforma | Web | 💲 | 🟩 |
 | [IDCrawl](https://www.idcrawl.com/) | Agregador de perfis públicos por nome/username | Web | 🆓 | 🟩 |
 | [Webmii](https://webmii.com/) | Presença web de uma pessoa | Web | 🆓 | 🟩 |
 | [PeekYou](https://www.peekyou.com/) | Perfis sociais por nome (EUA) | Web | 🆓 | 🟩 |
@@ -433,6 +434,8 @@ sha256sum evidencia.* > hashes.sha256
 | [FamilySearch](https://www.familysearch.org/) | Genealogia e registros civis históricos | Web | 🆓 | 🟩 |
 | [Find a Grave](https://www.findagrave.com/) | Registros de sepultamento | Web | 🆓 | 🟩 |
 | [Legacy.com](https://www.legacy.com/) | Obituários (mapeamento de relações familiares) | Web | 🆓 | 🟩 |
+
+**Acesso ao UserSearch:** Algumas pesquisas de nomes de usuário dispensam conta; o acesso completo requer conta aprovada, e os dados premium são pagos. Uso profissional a partir de 18 anos, sujeito à avaliação de elegibilidade do fornecedor.
 
 ---
 
